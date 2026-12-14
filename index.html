@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bean & Bloom Cafe</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home"><span class="logo-mark">☕</span> Bean <em>&</em> Bloom</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="navLinks">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#menu">Menu</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#order">Order</a>
+      <a class="nav-link" href="#cart">Cart <span class="cart-count" id="cartCount">0</span></a>
+      <a class="nav-link" href="#reviews">Reviews</a>
+      <a class="nav-link" href="#feedback">Feedback</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero page-section" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">FRESHLY BREWED • MADE WITH LOVE</p>
+        <h1>Your happy place<br><span>for coffee & bites.</span></h1>
+        <p class="hero-copy">Slow mornings, good conversations and your favourite cup. Find your little moment of joy at Bean & Bloom.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Explore menu <span>→</span></a>
+          <a class="text-link" href="#about">Discover our story</a>
+        </div>
+        <div class="hero-note"><span>★★★★★</span> Loved by coffee people</div>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1100&q=85" alt="Fresh coffee being poured">
+        <div class="floating-card"><span>☕</span><div><strong>Good coffee</strong><small>Better days begin here</small></div></div>
+      </div>
+    </section>
+
+    <section class="section menu-section page-section" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</p><h2>Our popular menu</h2></div>
+        <p>Fresh flavours, comforting classics<br>and a few sweet surprises.</p>
+      </div>
+      <div class="menu-tools">
+        <div class="filters" id="filters">
+          <button class="filter-btn selected" data-category="All">All</button>
+          <button class="filter-btn" data-category="Coffee">Coffee</button>
+          <button class="filter-btn" data-category="Food">Food</button>
+          <button class="filter-btn" data-category="Dessert">Dessert</button>
+        </div>
+        <input type="search" id="searchInput" placeholder="Search the menu..." aria-label="Search menu">
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section class="about-section page-section" id="about">
+      <div class="about-photo">
+        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=85" alt="Warm and welcoming cafe interior">
+        <span class="photo-stamp">EST. 2024<br>BREWED WITH CARE</span>
+      </div>
+      <div class="about-content">
+        <p class="eyebrow">OUR STORY</p>
+        <h2>More than coffee.<br><span>A feeling of home.</span></h2>
+        <p>Bean & Bloom began with one simple idea: a cafe should feel like your favourite corner of the day. We bring together carefully prepared coffee, fresh food and a warm space to pause, connect and recharge.</p>
+        <div class="about-points"><span>✦ Fresh ingredients</span><span>✦ Friendly service</span><span>✦ Made to make you smile</span></div>
+        <a class="btn btn-dark" href="#order">Visit our menu <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="section order-section page-section" id="order">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR FAVOURITES, YOUR WAY</p><h2>Place an order</h2></div>
+        <p>Add items from the menu<br>and review your order in the cart.</p>
+      </div>
+      <div class="order-panel">
+        <div><span class="order-icon">🛍️</span><h3>Ready for something delicious?</h3><p>Choose your favourite coffee, snack or dessert from our menu.</p></div>
+        <a class="btn btn-primary" href="#menu">Choose items <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="section cart-section page-section" id="cart">
+      <div class="section-heading"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your cart</h2></div><p>Everything you picked,<br>all in one place.</p></div>
+      <div class="cart-layout">
+        <div class="cart-items" id="cartItems"><p class="empty-cart">Your cart is empty. Add something tasty from our menu!</p></div>
+        <aside class="cart-summary">
+          <h3>Order summary</h3>
+          <div class="summary-line"><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+          <div class="summary-line"><span>Packaging</span><strong>₹10</strong></div>
+          <div class="summary-line total"><span>Total</span><strong id="total">₹0</strong></div>
+          <button class="btn btn-primary checkout-btn" id="checkoutBtn">Place order <span>→</span></button>
+          <small class="summary-note">Demo website — no real payment will be taken.</small>
+        </aside>
+      </div>
+    </section>
+
+    <section class="reviews-section page-section" id="reviews">
+      <div class="reviews-inner">
+        <p class="eyebrow">KIND WORDS</p><h2>Good coffee. Happy people.</h2>
+        <div class="review-grid">
+          <article class="review-card"><div class="stars">★★★★★</div><p>“A lovely place to relax. The coffee is smooth and the vibe is just perfect.”</p><strong>— Riya S.</strong></article>
+          <article class="review-card"><div class="stars">★★★★★</div><p>“Loved the sandwiches and the friendly service. Definitely coming back!”</p><strong>— Arjun M.</strong></article>
+          <article class="review-card"><div class="stars">★★★★★</div><p>“My favourite spot for a peaceful study break and a great cappuccino.”</p><strong>— Neha P.</strong></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feedback-section page-section" id="feedback">
+      <div class="feedback-intro"><p class="eyebrow">WE'RE LISTENING</p><h2>Your feedback<br><span>helps us bloom.</span></h2><p>Tell us about your experience. Your thoughts help us make every visit better.</p></div>
+      <form class="feedback-form" id="feedbackForm">
+        <label for="customerName">Your name</label><input id="customerName" name="name" type="text" placeholder="Enter your name" required>
+        <label for="customerEmail">Email address</label><input id="customerEmail" name="email" type="email" placeholder="you@example.com" required>
+        <label for="rating">Your rating</label><select id="rating" name="rating" required><option value="">Choose a rating</option><option value="5">★★★★★ - Excellent</option><option value="4">★★★★ - Very good</option><option value="3">★★★ - Good</option><option value="2">★★ - Could be better</option><option value="1">★ - Needs improvement</option></select>
+        <label for="message">Your message</label><textarea id="message" name="message" rows="4" placeholder="Share your experience..." required></textarea>
+        <button class="btn btn-primary" type="submit">Send feedback <span>→</span></button>
+        <p class="form-message" id="formMessage" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="logo footer-logo" href="#home">☕ Bean <em>&</em> Bloom</a><p>Good coffee, good company, good days.</p><small>© 2026 Bean & Bloom Cafe. Demo website.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
